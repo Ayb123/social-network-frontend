@@ -1,0 +1,106 @@
+.feed-layout {
+  min-height: 100vh;
+  background-color: #f7f7f8;
+}
+
+.navbar {
+  height: 58px;
+  background: #ffffff;
+  border-bottom: 1px solid #ebebeb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    .logo-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #6366f1;
+    }
+
+    span {
+      font-size: 16px;
+      font-weight: 600;
+      color: #111;
+    }
+  }
+
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    .nav-user {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .logout-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #888;
+      display: flex;
+      align-items: center;
+      padding: 6px;
+      border-radius: 8px;
+      transition: background 0.2s, color 0.2s;
+
+      &:hover {
+        background: #f0f0f3;
+        color: #6366f1;
+      }
+    }
+  }
+}
+
+.feed-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.welcome-card {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #ebebeb;
+  padding: 48px 32px;
+  text-align: center;
+
+  .welcome-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background: #eef0fe;
+    border-radius: 14px;
+    margin-bottom: 20px;
+
+    mat-icon {
+      color: #6366f1;
+      font-size: 26px;
+      width: 26px;
+      height: 26px;
+    }
+  }
+
+  h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #111;
+    margin: 0 0 8px;
+  }
+
+  p {
+    font-size: 14px;
+    color: #888;
+    margin: 0;
+  }
+}
