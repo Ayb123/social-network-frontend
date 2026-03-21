@@ -1,0 +1,24 @@
+<div class="feed-layout">
+  <nav class="navbar">
+    <div class="nav-brand">
+      <div class="logo-dot"></div>
+      <span>ALONE</span>
+    </div>
+    <div class="nav-right">
+      <span class="nav-user" *ngIf="user$ | async as user">Bonjour, {{ user.firstName }}</span>
+      <button class="logout-btn" (click)="logout()">
+        <mat-icon>logout</mat-icon>
+      </button>
+    </div>
+  </nav>
+
+  <div class="feed-container">
+    <div class="welcome-card">
+      <div class="welcome-icon">
+        <mat-icon>celebration</mat-icon>
+      </div>
+      <h2>Bienvenue sur votre feed</h2>
+      <p>Les posts arrivent bientôt...</p>
+    </div>
+  </div>
+</div>
